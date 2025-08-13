@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Viagem Interativa ao Velho Oeste – Explorando o Texas</title>
+
+<!-- Google Fonts Rye e Cinzel -->
+<link href="https://fonts.googleapis.com/css2?family=Cinzel&family=Rye&display=swap" rel="stylesheet" />
+
+<!-- Leaflet CSS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+<!-- CSS próprio -->
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Viagem Interativa ao Velho Oeste – Explorando o Texas</h1>
+  <p>Descubra os marcos históricos e culturais do Velho Oeste americano no estado do Texas, onde a aventura e a história se encontram.</p>
+</header>
+
+<main>
+  <section>
+    <h2>Pontos Turísticos Históricos do Texas</h2>
+    <div class="points-container" id="points">
+      <article class="point-card">
+        <img src="faroe.webp" alt="Imagem do The Alamo" />
+        <h3>The Alamo</h3>
+        <div class="city">San Antonio</div>
+        <p>Forte histórico e símbolo da luta pela independência do Texas. Foi palco da famosa Batalha do Álamo em 1836.</p>
+      </article>
+
+      <article class="point-card">
+        <img src="faro.jpg" alt="Imagem do Fort Worth Stockyards" />
+        <h3>Fort Worth Stockyards</h3>
+        <div class="city">Fort Worth</div>
+        <p>Área histórica famosa pelos cowboys, rodeios e pela tradição do Velho Oeste, com shows e lojas temáticas.</p>
+      </article>
+
+      <article class="point-card">
+        <img src="img/texas-ranger-hall-of (1).jpg" alt="Imagem do Texas Ranger Hall of Fame" />
+        <h3>Texas Ranger Hall of Fame</h3>
+        <div class="city">Waco</div>
+        <p>Museu dedicado aos Texas Rangers, força policial lendária que protegeu o Texas durante o Velho Oeste.</p>
+      </article>
+
+      <article class="point-card">
+        <img src="img/Dodge-City-scaled.jpg" alt="Imagem do Dodge City Historic District" />
+        <h3>Dodge City Historic District</h3>
+        <div class="city">Dodge City</div>
+        <p>Embora Dodge City fique no Kansas, muitos eventos do Velho Oeste influenciaram o Texas e seus arredores, sendo referência histórica para o oeste americano.</p>
+      </article>
+
+      <article class="point-card">
+        <img src="img/historic-jefferson-hotel-texas-1024x683.webp" alt="Imagem do Historic Jefferson" />
+        <h3>Historic Jefferson</h3>
+        <div class="city">Jefferson</div>
+        <p>Cidade histórica do leste do Texas, com arquitetura preservada do século XIX e forte influência do comércio fluvial.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Mapa Interativo dos Pontos Históricos</h2>
+    <div id="map"></div>
+  </section>
+</main>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<!-- Script próprio -->
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,151 @@
+/* Reset básico */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cinzel', serif;
+  background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #CD853F 100%);
+  color: #2F1B14;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background: linear-gradient(rgba(139, 69, 19, 0.9), rgba(160, 82, 45, 0.9));
+  padding: 1.5rem 2rem;
+  text-align: center;
+  border-bottom: 5px solid #FFD700;
+}
+
+header h1 {
+  font-family: 'Rye', cursive;
+  font-size: 3rem;
+  margin: 0 0 0.25rem;
+  color: #FFD700;
+  text-shadow: 2px 2px 3px #654321;
+}
+
+header p {
+  font-size: 1.2rem;
+  font-style: italic;
+  color: #F5DEB3;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+main {
+  flex: 1;
+  padding: 1rem 2rem;
+  background: #F5DEB3;
+}
+
+section {
+  max-width: 1200px;
+  margin: 1rem auto;
+}
+
+h2 {
+  font-family: 'Rye', cursive;
+  font-size: 2.5rem;
+  color: #8B4513;
+  margin-bottom: 1rem;
+  border-bottom: 3px solid #D2691E;
+  padding-bottom: 0.3rem;
+}
+
+/* Cards dos pontos turísticos */
+.points-container {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.point-card {
+  background: linear-gradient(145deg, #F5DEB3, #DEB887);
+  border-radius: 8px;
+  box-shadow: 4px 4px 8px #A0522D;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 3px solid #8B4513;
+}
+
+.point-card img {
+  max-width: 100%;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+  border: 2px solid #654321;
+}
+
+.point-card h3 {
+  font-family: 'Cinzel', serif;
+  color: #654321;
+  margin: 0.3rem 0;
+}
+
+.point-card .city {
+  font-style: italic;
+  color: #A0522D;
+  margin-bottom: 0.5rem;
+}
+
+.point-card p {
+  color: #2F1B14;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+/* Mapa */
+#map {
+  height: 450px;
+  max-width: 1200px;
+  margin: 2rem auto;
+  border: 5px solid #8B4513;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px #654321;
+}
+
+/* Ícones dos marcadores - estrela dourada */
+.leaflet-marker-icon.custom-icon {
+  border-radius: 50%;
+  border: 2px solid #FFD700;
+  background-color: #D2691E;
+  color: #FFD700;
+  text-align: center;
+  font-size: 1.2rem;
+  line-height: 28px;
+  width: 28px;
+  height: 28px;
+  font-weight: bold;
+  box-shadow: 1px 1px 3px #654321;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+  header p {
+    font-size: 1rem;
+    padding: 0 1rem;
+  }
+  main {
+    padding: 1rem;
+  }
+  #map {
+    height: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+  header p {
+    font-size: 0.9rem;
+  }
+}
